@@ -71,9 +71,9 @@
 | **TimerFit** | 2025.04 ~ Present | SwiftUI · Combine · watchOS · WidgetKit · AlarmKit · Firebase | 480 commits · 157 PRs · 10.1K lines · 테스트 189건 |
 | **Gongmoa** | 2026.07 ~ Present | React · TypeScript · Capacitor · Supabase · Vercel | 176 commits · 100 PRs · 9.7K lines · 테스트 364건 |
 | **Doblin** | 2026.07 ~ Present | SwiftUI · TCA · SwiftData · Firebase | 251 commits · 18 PRs · 9.8K lines · 테스트 279건 · 5개 언어 |
-| **Cargineer** | 2025.04 ~ Present | SwiftUI · SwiftData · CloudKit · Swift Charts | 252 commits · 14.4K lines · 테스트 380건 |
+| **Cargineer** | 2025.04 ~ Present | SwiftUI · SwiftData · CloudKit · Swift Charts | 346 commits · 22.5K lines · 테스트 692건 |
 
-<sub>지표 기준 2026-11-15 · 각 저장소 git 이력에서 집계. 커밋은 전체 브랜치, 라인·테스트는 출시된 코드(main) 기준(라인은 테스트 제외 소스, 테스트는 유닛·UI 케이스 수).</sub>
+<sub>지표 기준 2026-11-15(Cargineer는 2026-12-29) · 각 저장소 git 이력에서 집계. 커밋은 전체 브랜치, 라인·테스트는 출시된 코드(main) 기준(라인은 테스트 제외 소스, 테스트는 유닛·UI 케이스 수).</sub>
 
 <table>
 <tr>
@@ -129,12 +129,13 @@
 
 주유·정비 기록과 실연비를 관리하는 다중 차량 앱. 멈춰 있던 **UIKit 프로토타입을 SwiftUI로 전면 재구축**해 출시했습니다.
 
-- **재구축 전후** — 앱 코드의 외부 의존성 4개 → **0개**(Firebase는 관측 전용으로 격리), 도달 가능한 화면 2개 → **13개+**, 테스트 0건 → **380건**
+- **재구축 전후** — 앱 코드의 외부 의존성 4개 → **0개**(Firebase는 관측 전용으로 격리), 도달 가능한 화면 2개 → **13개+**, 테스트 0건 → **692건**
 - **도메인 엔진 3종**(프레임워크 의존 없는 순수 함수) — Full-to-Full 실연비 · 정비 시기 예측 · 차량 건강 점수
   - 기준점이 없는 **첫 주유는 연비를 계산하지 않습니다** — 추정값을 실측처럼 보여주지 않기 위해
-- **디자인 시스템** — 컬러 토큰 19종을 Light/Dark 두 벌로(뷰 코드에 색 리터럴 0개), 대비·Dynamic Type·Reduce Motion 대응
-- Swift Charts 연비 추이·비용 도넛, 정비 예측·서류 만료 **로컬 알림 자동 재예약**, 차량 선택형 위젯, **iCloud 동기화**(CloudKit), **앱 잠금**(Keychain PIN · Face ID)
-- 전 타깃 **Swift 6 + Strict Concurrency 경고 0**, XCUITest로 핵심 플로우와 회귀 고정
+- **2.0 새 디자인** — 홈을 열면 다음 정비까지 남은 거리와 날짜가 **도로 표지판처럼 크게** 보이고, 주유·정비·주행거리는 아래 막대 한 번으로 적습니다. 앱 아이콘과 위젯도 같은 표지판입니다
+- **디자인 시스템** — 컬러 토큰 26종을 Light/Dark 두 벌로(뷰 코드에 색 리터럴 0개), 대비·Dynamic Type·Reduce Motion 대응
+- Swift Charts 연비 추이, 달마다 쓴 돈, 정비 예측·서류 만료 **로컬 알림 자동 재예약**, 차량 선택형 위젯, **iCloud 동기화**(CloudKit), **앱 잠금**(Keychain PIN · Face ID)
+- 전 타깃 **Swift 6 언어 모드**, XCUITest로 핵심 플로우와 회귀 고정
 </td>
 </tr>
 </table>
