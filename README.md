@@ -71,7 +71,7 @@
 | **TimerFit** | 2025.04 ~ Present | SwiftUI · Combine · watchOS · WidgetKit · AlarmKit · Firebase | 480 commits · 157 PRs · 10.1K lines · 테스트 189건 |
 | **Gongmoa** | 2026.07 ~ Present | React · TypeScript · Capacitor · Supabase · Vercel | 176 commits · 100 PRs · 9.7K lines · 테스트 364건 |
 | **Doblin** | 2026.07 ~ Present | SwiftUI · TCA · SwiftData · Firebase | 251 commits · 18 PRs · 9.8K lines · 테스트 279건 · 5개 언어 |
-| **Cargineer** | 2025.04 ~ Present | SwiftUI · SwiftData · CloudKit · Swift Charts | 342 commits · 22.3K lines · 테스트 692건 |
+| **Cargineer** | 2025.04 ~ Present | SwiftUI · SwiftData · CloudKit · Swift Charts | 346 commits · 22.5K lines · 테스트 692건 |
 
 <sub>지표 기준 2026-11-15(Cargineer는 2026-12-29) · 각 저장소 git 이력에서 집계. 커밋은 전체 브랜치, 라인·테스트는 출시된 코드(main) 기준(라인은 테스트 제외 소스, 테스트는 유닛·UI 케이스 수).</sub>
 
